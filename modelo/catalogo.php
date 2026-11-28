@@ -12,10 +12,10 @@ class catalogo extends datos
                 : '';
 
             return '
-            <div class="col-12 text-start text-muted py-5">
-                <div class="d-flex align-items-center gap-3">
-                    <span><i class="bi ' . htmlspecialchars($emptyIcon, ENT_QUOTES, 'UTF-8') . ' fs-1" style="color: #FF8C00;"></i></span>
-                    <div class="text-start">
+            <div class="col-12 text-center text-muted py-5 px-3">
+                <div class="d-flex flex-column align-items-center justify-content-center gap-2">
+                    <span class="flex-shrink-0"><i class="bi ' . htmlspecialchars($emptyIcon, ENT_QUOTES, 'UTF-8') . ' fs-1" style="color: #FF8C00;"></i></span>
+                    <div class="text-center">
                         <h5 class="text-dashboard mb-1">' . htmlspecialchars($emptyTitle, ENT_QUOTES, 'UTF-8') . '</h5>
                         ' . $subtitleHtml . '
                     </div>
