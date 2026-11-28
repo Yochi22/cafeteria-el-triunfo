@@ -57,19 +57,19 @@
 
             <div class="card border-0 shadow-sm rounded-4 mb-4">
                 <div class="card-header bg-white border-bottom-0 pt-4 pb-0 px-4">
-                    <h6 class="text-dashboard mb-1 text-uppercase mb-0" id="fechaAcutal"> </h6>
+                    <h6 class="text-dashboard text-uppercase mb-0" id="fechaAcutal"></h6>
                 </div>
-                <div class="card-body p-0 mt-3">
+                <div class="card-body p-3">
                     <div class="table-responsive">
-                        <table id="tblVentas" class="table table-hover align-middle mb-0 text-center">
-                            <thead class="table-light text-dashboard mb-1">
+                        <table id="tblVentas" class="table table-hover align-middle text-center w-100 mb-0">
+                            <thead class="text-dashboard border-bottom">
                                 <tr>
-                                    <th class="py-3">N° Orden</th>
-                                    <th class="py-3">Nombre del Personal</th>
-                                    <th class="py-3">Monto Total</th>
-                                    <th class="py-3">Tipo de Pago</th>
-                                    <th class="py-3">Detalles de Venta</th>
-                                    <th class="py-3">Acciones</th>
+                                    <th class="text-center py-3">N° Orden</th>
+                                    <th class="text-center py-3">Nombre del Personal</th>
+                                    <th class="text-center py-3">Monto Total</th>
+                                    <th class="text-center py-3">Tipo de Pago</th>
+                                    <th class="text-center py-3">Detalles de Venta</th>
+                                    <th class="text-center py-3">Acciones</th>
                                 </tr>
                             </thead>
                             <tbody>
